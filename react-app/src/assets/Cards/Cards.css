@@ -1,0 +1,38 @@
+.container {
+    margin-top: 20px;
+}
+
+.container__buttons {
+    display: flex;
+    margin-bottom: 30px;
+}
+
+.container__text {
+    margin: 0px 20px 0px 0px;
+}
+
+button {
+    margin: 0px 20px 0px 0px;
+}
+
+.container__ul {
+    padding: 0px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 20px;
+    list-style: none;
+}
+
+li {
+    width: 130px;
+    height: 155px;
+    background-color: gray;
+    border-radius: 10px;
+}
+
+.container__info {
+    width: 100%;
+    height: auto;
+    background: gray;
+}
